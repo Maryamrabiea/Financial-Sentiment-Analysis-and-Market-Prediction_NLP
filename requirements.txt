@@ -1,0 +1,16 @@
+# notebook
+pandas
+numpy
+matplotlib
+scikit-learn
+torch
+transformers
+datasets
+vaderSentiment
+spacy
+yfinance
+tensorflow
+# data_collection.py
+requests
+praw
+tweepy
